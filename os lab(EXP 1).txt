@@ -1,0 +1,97 @@
+vaishnavi@DESKTOP-CT8SQFT:~$ mkdir OS_Exp1
+vaishnavi@DESKTOP-CT8SQFT:~$ cd OS_Exp1
+vaishnavi@DESKTOP-CT8SQFT:~/OS_Exp1$ pwd
+/home/vaishnavi/OS_Exp1
+vaishnavi@DESKTOP-CT8SQFT:~/OS_Exp1$ cd ~
+vaishnavi@DESKTOP-CT8SQFT:~$ mkdir os_lab temp_dir
+vaishnavi@DESKTOP-CT8SQFT:~$ ls
+LinuxLab  OS_Exp1  os_lab  session  temp_dir
+vaishnavi@DESKTOP-CT8SQFT:~$ cd os_lab
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ pwd
+/home/vaishnavi/os_lab
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ touch file1.txt file2.txt
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ ls
+file1.txt  file2.txt
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ cat > file1.txt << EOF
+Line 1: Operating Systems Lab
+Line 2: Linux Commands
+Line 3: File System Navigation
+Line 4: Process Management
+Line 5: Shell Scripting
+Line 6: Memory Management
+Line 7: Deadlocks
+Line 8: CPU Scheduling
+Line 9: Disk Scheduling
+Line 10: File Allocation
+Line 11: Virtual Memory
+Line 12: End of File
+EOF
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ cat file1.txt
+Line 1: Operating Systems Lab
+Line 2: Linux Commands
+Line 3: File System Navigation
+Line 4: Process Management
+Line 5: Shell Scripting
+Line 6: Memory Management
+Line 7: Deadlocks
+Line 8: CPU Scheduling
+Line 9: Disk Scheduling
+Line 10: File Allocation
+Line 11: Virtual Memory
+Line 12: End of File
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ ls
+file1.txt  file2.txt
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ nl -ba file1.txt
+     1  Line 1: Operating Systems Lab
+     2  Line 2: Linux Commands
+     3  Line 3: File System Navigation
+     4  Line 4: Process Management
+     5  Line 5: Shell Scripting
+     6  Line 6: Memory Management
+     7  Line 7: Deadlocks
+     8  Line 8: CPU Scheduling
+     9  Line 9: Disk Scheduling
+    10  Line 10: File Allocation
+    11  Line 11: Virtual Memory
+    12  Line 12: End of File
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ head -n 5 file1.txt
+Line 1: Operating Systems Lab
+Line 2: Linux Commands
+Line 3: File System Navigation
+Line 4: Process Management
+Line 5: Shell Scripting
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ tail -n 4 file1.txt
+Line 9: Disk Scheduling
+Line 10: File Allocation
+Line 11: Virtual Memory
+Line 12: End of File
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ cp file1.txt file1_copy.txt
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ ls
+file1.txt  file1_copy.txt  file2.txt
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ mv file2.txt renamed_file.txt
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ mkdir backup
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ mv file1_copy.txt backup/
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ ls
+backup  file1.txt  renamed_file.txt
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ ls backup
+file1_copy.txt
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ rm renamed_file.txt
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ ls -R
+.:
+backup  file1.txt
+
+./backup:
+file1_copy.txt
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ cd ~
+vaishnavi@DESKTOP-CT8SQFT:~$ ls
+LinuxLab  OS_Exp1  os_lab  session  temp_dir
+vaishnavi@DESKTOP-CT8SQFT:~$ rmdir temp_dir
+vaishnavi@DESKTOP-CT8SQFT:~$ cd ~/os_lab
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$ ls -R
+.:
+backup  file1.txt
+
+./backup:
+file1_copy.txt
+vaishnavi@DESKTOP-CT8SQFT:~/os_lab$
+
